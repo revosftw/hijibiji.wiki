@@ -1,4 +1,3 @@
-## Introduction
 The world is gradually moving towards a digital age, with the idea of connecting each and every individual and their devices. We have access to huge volume of information at our fingertips and there is a need to enable faster sharing of information. 
 In a typical LAN environment, bandwidth gets throttled when a single source serves to multiple clients that connect to it. This project aims to tackle this problem, and try to create an application to enable faster sharing of files in a LAN environment.
 
