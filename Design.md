@@ -1,4 +1,3 @@
-# Design
 ## Technical Environment
 The technical environment used to develop the project is as follows:
 * Processor : Intel® i5 processor
